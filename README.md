@@ -16,8 +16,8 @@ One signed apt repository holds the `.deb` of every packaged product, so users a
 source and one key, with the `lemchenet-archive-keyring` package:
 
 ```bash
-curl -fsSLO https://products.lemche.net/apt/lemchenet-archive-keyring.deb
-sudo apt install ./lemchenet-archive-keyring.deb
+curl -fsSLo /tmp/lemchenet-archive-keyring.deb https://products.lemche.net/apt/lemchenet-archive-keyring.deb
+sudo apt install /tmp/lemchenet-archive-keyring.deb
 sudo apt update
 ```
 
