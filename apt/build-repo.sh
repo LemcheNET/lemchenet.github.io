@@ -59,7 +59,14 @@ if [ -n "${APT_SIGNING_KEY_ID:-}" ]; then
     fi
 fi
 
+# Architecture: all packages go into the index of every other architecture.
+shopt -s nullglob
+archs=$(for deb in "$debs"/*.deb; do dpkg-deb -f "$deb" Architecture; done | sort -u | grep -vx all || true)
+archs=$(echo ${archs:-amd64})
+
 # The source and the key, as files and as the lemchenet-archive-keyring package.
+# Architectures keeps apt from asking for indexes the repository does not have, such as i386
+# on a machine with i386 enabled for Steam or Wine.
 cp "$key_asc" "$out/lemchenet-archive-keyring.asc"
 gpg --batch --yes --dearmor --output "$out/lemchenet-archive-keyring.gpg" "$key_asc"
 cat > "$out/lemchenet.sources" <<EOF
@@ -68,6 +75,7 @@ Types: deb
 URIs: $url
 Suites: $suite
 Components: $component
+Architectures: $archs
 Signed-By: /usr/share/keyrings/lemchenet-archive-keyring.gpg
 EOF
 
@@ -97,7 +105,6 @@ cp "$keyring_deb" "$out/lemchenet-archive-keyring.deb"
 
 # The pool, one folder per package.
 rm -rf "$out/pool" "$out/dists"
-shopt -s nullglob
 for deb in "$debs"/*.deb "$keyring_deb"; do
     name=$(dpkg-deb -f "$deb" Package)
     dir="$out/pool/$component/${name:0:1}/$name"
@@ -106,9 +113,6 @@ for deb in "$debs"/*.deb "$keyring_deb"; do
 done
 
 cd "$out"
-# Architecture: all packages go into the index of every other architecture.
-archs=$(for deb in pool/*/*/*/*.deb; do dpkg-deb -f "$deb" Architecture; done | sort -u | grep -vx all || true)
-archs=${archs:-amd64}
 for arch in $archs; do
     dir="dists/$suite/$component/binary-$arch"
     mkdir -p "$dir"
@@ -123,7 +127,7 @@ apt-ftparchive \
     -o APT::FTPArchive::Release::Suite="$suite" \
     -o APT::FTPArchive::Release::Codename="$suite" \
     -o APT::FTPArchive::Release::Components="$component" \
-    -o APT::FTPArchive::Release::Architectures="$(echo $archs)" \
+    -o APT::FTPArchive::Release::Architectures="$archs" \
     -o APT::FTPArchive::Release::Description="LemcheNET products" \
     release "dists/$suite" > "$work/Release"
 mv "$work/Release" "dists/$suite/Release"
