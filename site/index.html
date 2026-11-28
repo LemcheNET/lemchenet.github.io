@@ -145,8 +145,8 @@
     <h2>Install with apt</h2>
     <p>The packaged products come from one signed apt repository. Add it once, and apt installs them and updates them
       with the rest of your system (Debian, Ubuntu, Kubuntu, KDE neon).</p>
-<pre><code>curl -fsSLO https://products.lemche.net/apt/lemchenet-archive-keyring.deb
-sudo apt install ./lemchenet-archive-keyring.deb
+<pre><code>curl -fsSLo /tmp/lemchenet-archive-keyring.deb https://products.lemche.net/apt/lemchenet-archive-keyring.deb
+sudo apt install /tmp/lemchenet-archive-keyring.deb
 sudo apt update
 sudo apt install msol clauds mic-indicator</code></pre>
     <p>The <code>lemchenet-archive-keyring</code> package adds the repository and the key that signs it, and keeps both
