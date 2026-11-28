@@ -21,6 +21,10 @@ sudo apt install ./lemchenet-archive-keyring.deb
 sudo apt update
 ```
 
+The repository is signed with the key
+`421F 29A6 EE6F EFAE CF33  830D AE48 48F6 C2CB 503A` ("LemcheNET apt repository",
+expires 2031-11-27), published in `apt/lemchenet-archive-keyring.asc`.
+
 How it is built:
 
 - `apt/products.conf` lists the product repositories, the release asset to take from
