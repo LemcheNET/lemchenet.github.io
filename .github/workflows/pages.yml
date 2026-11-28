@@ -1,27 +1,103 @@
 name: Pages
 
+# Deploys products.lemche.net (site/) together with the LemcheNET apt repository (site/apt), which
+# holds the .deb files of the GitHub releases of the repositories in apt/products.conf. Every run
+# rebuilds the repository in full.
+#
+# A product's release workflow starts this with a repository_dispatch (event type apt-release), so
+# a new version reaches apt within minutes. The nightly run catches a dispatch that failed.
+# Pull requests build and test the repository unsigned, without deploying it.
+#
+# Needs the secret APT_SIGNING_KEY: the armored secret key, without a passphrase, of the public
+# key in apt/lemchenet-archive-keyring.asc. See README.md#the-apt-repository.
 on:
   push:
     branches: [main]
+  pull_request:
+  repository_dispatch:
+    types: [apt-release]
+  schedule:
+    - cron: '17 3 * * *'
   workflow_dispatch:
 
 permissions:
   contents: read
 
 concurrency:
-  group: pages
+  group: pages-${{ github.event_name == 'pull_request' && github.ref || 'deploy' }}
   cancel-in-progress: false
 
 jobs:
   build:
-    name: Build site
+    name: Build site and apt repository
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
+
+      - name: Install the repository tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends dpkg-dev apt-utils gnupg >/dev/null
+
+      - name: Download the .deb files of the releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir -p "$RUNNER_TEMP/debs"
+          grep -vE '^\s*(#|$)' apt/products.conf | while read -r repo pattern keep; do
+            limit=$([ "$keep" = 0 ] && echo 200 || echo "$keep")
+            for tag in $(gh release list --repo "$repo" --exclude-drafts --exclude-pre-releases \
+                           --limit "$limit" --json tagName -q '.[].tagName'); do
+              gh release download "$tag" --repo "$repo" --pattern "$pattern" \
+                --dir "$RUNNER_TEMP/debs" --skip-existing || echo "$repo $tag has no $pattern"
+            done
+          done
+          ls -l "$RUNNER_TEMP/debs"
+
+      - name: Build and sign the apt repository
+        env:
+          APT_SIGNING_KEY: ${{ secrets.APT_SIGNING_KEY }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          if [ -n "$APT_SIGNING_KEY" ]; then
+            export GNUPGHOME="$RUNNER_TEMP/gnupg"
+            mkdir -m 700 "$GNUPGHOME"
+            printf '%s\n' "$APT_SIGNING_KEY" | gpg --batch --quiet --import
+            APT_SIGNING_KEY_ID=$(gpg --batch --with-colons --list-secret-keys | awk -F: '/^fpr:/ {print $10; exit}')
+            export APT_SIGNING_KEY_ID
+          elif [ "$EVENT" != pull_request ]; then
+            echo "::error::The secret APT_SIGNING_KEY is missing. apt refuses an unsigned repository."
+            exit 1
+          fi
+          apt/build-repo.sh "$RUNNER_TEMP/debs" site/apt
+          rm -rf "$RUNNER_TEMP/gnupg"
+
+      - name: Test the repository with apt
+        run: |
+          # The keyring package is how users add the repository, so the test starts with it.
+          sudo apt-get install -y -qq ./site/apt/lemchenet-archive-keyring.deb
+          src=/etc/apt/sources.list.d/lemchenet.sources
+          sudo sed -i "s#^URIs: .*#URIs: file://$PWD/site/apt#" "$src"
+          # Pull requests (from forks) get no signing key: test those unsigned.
+          [ -f site/apt/dists/stable/InRelease ] || echo "Trusted: yes" | sudo tee -a "$src" >/dev/null
+          sudo apt-get update 2>&1 | tee "$RUNNER_TEMP/update.log"
+          # Any warning or error about our repository (bad signature, missing files) fails the job.
+          ! grep -E '^(W|E):' "$RUNNER_TEMP/update.log" | grep -i 'site/apt'
+          for p in $(grep -h '^Package:' site/apt/dists/stable/main/binary-*/Packages | sort -u | cut -d' ' -f2); do
+            apt-cache policy "$p" | grep -q 'site/apt' || { echo "::error::$p is not in the repository"; exit 1; }
+            echo "$p: $(apt-cache policy "$p" | awk '/Candidate/ {print $2}')"
+          done
+          # msol is Architecture: all and installs on the runner; Clauds needs Kubuntu 26.04.
+          sudo apt-get install -y -qq msol >/dev/null
+          msol version
+          sudo apt-get purge -y -qq msol lemchenet-archive-keyring >/dev/null
+
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6.0.0
+        if: github.event_name != 'pull_request'
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5.0.0
+        if: github.event_name != 'pull_request'
         with:
           path: site
 
@@ -30,6 +106,7 @@ jobs:
   deploy:
     name: Deploy site
     needs: build
+    if: github.event_name != 'pull_request'
     runs-on: ubuntu-latest
     permissions:
       pages: write

@@ -40,6 +40,13 @@
   .btn.primary { background: var(--accent); color: var(--accent-fg); }
   .btn.secondary { border: 1px solid var(--line); color: var(--fg); }
 
+  .apt { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; margin-bottom: 64px; }
+  .apt h2 { margin: 0 0 8px; font-size: 22px; }
+  .apt p { margin: 0 0 12px; color: var(--muted); font-size: 15.5px; }
+  .apt pre { margin: 0 0 12px; padding: 14px 16px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line);
+             overflow-x: auto; font-size: 14px; line-height: 1.5; }
+  .apt code { font-family: ui-monospace, "Cascadia Code", "DejaVu Sans Mono", monospace; }
+
   footer { border-top: 1px solid var(--line); padding: 26px 0 44px; color: var(--muted); font-size: 14px; }
   footer p { margin: 6px 0; }
 </style>
@@ -133,6 +140,20 @@
       </div>
     </article>
   </main>
+
+  <section class="apt" id="apt">
+    <h2>Install with apt</h2>
+    <p>The packaged products come from one signed apt repository. Add it once, and apt installs them and updates them
+      with the rest of your system (Debian, Ubuntu, Kubuntu, KDE neon).</p>
+<pre><code>curl -fsSLO https://products.lemche.net/apt/lemchenet-archive-keyring.deb
+sudo apt install ./lemchenet-archive-keyring.deb
+sudo apt update
+sudo apt install msol clauds</code></pre>
+    <p>The <code>lemchenet-archive-keyring</code> package adds the repository and the key that signs it, and keeps both
+      up to date. To add them by hand instead, put
+      <a href="apt/lemchenet-archive-keyring.gpg">lemchenet-archive-keyring.gpg</a> in <code>/usr/share/keyrings/</code>
+      and <a href="apt/lemchenet.sources">lemchenet.sources</a> in <code>/etc/apt/sources.list.d/</code>.</p>
+  </section>
 </div>
 
 <footer>
