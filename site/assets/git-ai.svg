@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>git-ai</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d5bd9"/>
+      <stop offset="1" stop-color="#2a2f8f"/>
+    </linearGradient>
+    <linearGradient id="spark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffc247"/>
+      <stop offset="1" stop-color="#f28c1b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- tile background -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+
+  <!-- commit graph: main line and a branch -->
+  <g fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round">
+    <path d="M76 52 V204"/>
+    <path d="M76 168 C76 134 132 136 132 104" opacity="0.8"/>
+  </g>
+  <circle cx="76" cy="60" r="18" fill="#ffffff"/>
+  <circle cx="76" cy="196" r="18" fill="#ffffff"/>
+  <circle cx="132" cy="96" r="18" fill="#ffffff" opacity="0.9"/>
+
+  <!-- drafted message lines -->
+  <g fill="#ffffff">
+    <rect x="128" y="150" width="88" height="12" rx="6" opacity="0.95"/>
+    <rect x="128" y="174" width="64" height="12" rx="6" opacity="0.65"/>
+    <rect x="128" y="198" width="76" height="12" rx="6" opacity="0.65"/>
+  </g>
+
+  <!-- AI sparkle -->
+  <path d="M190 40 C194 64 200 70 224 74 C200 78 194 84 190 108 C186 84 180 78 156 74 C180 70 186 64 190 40 Z"
+        fill="url(#spark)"/>
+</svg>

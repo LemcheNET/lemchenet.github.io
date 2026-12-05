@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>dco-signoff</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d5bd9"/>
+      <stop offset="1" stop-color="#2a2f8f"/>
+    </linearGradient>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dfe4f5"/>
+    </linearGradient>
+    <linearGradient id="ok" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5fd38d"/>
+      <stop offset="1" stop-color="#2f9e5b"/>
+    </linearGradient>
+  </defs>
+
+  <!-- tile background -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+
+  <!-- certificate -->
+  <rect x="52" y="40" width="132" height="168" rx="16" fill="url(#paper)"/>
+  <g fill="#2a2f8f" opacity="0.2">
+    <rect x="72" y="66" width="92" height="10" rx="5"/>
+    <rect x="72" y="88" width="76" height="10" rx="5"/>
+    <rect x="72" y="110" width="84" height="10" rx="5"/>
+  </g>
+
+  <!-- signature -->
+  <path d="M70 168 C82 140 92 140 94 162 C96 182 108 150 118 156 C126 160 128 170 146 162"
+        fill="none" stroke="#2a2f8f" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- verified seal -->
+  <circle cx="186" cy="182" r="34" fill="url(#ok)" stroke="#2f3ab0" stroke-width="7"/>
+  <path d="M170 182 L182 194 L203 170" fill="none" stroke="#ffffff" stroke-width="10"
+        stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
