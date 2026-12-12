@@ -1,0 +1,370 @@
+Package: clauds
+Version: 0.2.0
+Architecture: amd64
+Maintainer: https://github.com/LemcheNET/clauds-kde/issues
+Installed-Size: 12520
+Depends: qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6colorscheme6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6statusnotifieritem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 13)
+Recommends: claude-desktop, qml6-module-org-kde-desktop
+Filename: pool/main/c/clauds/clauds_0.2.0_amd64.deb
+Size: 4991056
+MD5sum: 09b178df737c5750cc7a7f1dd3c7785b
+SHA1: 03bc6ca9c80945043d8772ec22d9adc7386196f9
+SHA256: 2c76acc8057fe20980fed23479b8ceefb394627d025d0f9a1364a83630b53db0
+Section: utils
+Priority: optional
+Homepage: https://products.lemche.net/clauds-kde/
+Description: Switch the Claude desktop app between accounts (KDE Plasma)
+
+Package: clauds
+Version: 0.2.1
+Architecture: amd64
+Maintainer: https://github.com/LemcheNET/clauds-kde/issues
+Installed-Size: 12520
+Depends: qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6colorscheme6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6statusnotifieritem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 13)
+Recommends: claude-desktop, qml6-module-org-kde-desktop
+Filename: pool/main/c/clauds/clauds_0.2.1_amd64.deb
+Size: 4991050
+MD5sum: 11f346834e36b437656e32e4bb872ec4
+SHA1: 6d43b9251ed71d314356256f747006135ae9d42f
+SHA256: f0489d685dc5eae76b36f64de8b2e50f5b3d44317be203d27ef7f89cc6a1b9d3
+Section: utils
+Priority: optional
+Homepage: https://products.lemche.net/clauds-kde/
+Description: Switch the Claude desktop app between accounts (KDE Plasma)
+
+Package: clauds
+Version: 0.2.2
+Architecture: amd64
+Maintainer: https://github.com/LemcheNET/clauds-kde/issues
+Installed-Size: 12520
+Depends: qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6colorscheme6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6statusnotifieritem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 13)
+Recommends: claude-desktop, qml6-module-org-kde-desktop
+Filename: pool/main/c/clauds/clauds_0.2.2_amd64.deb
+Size: 4991042
+MD5sum: e8bfcd0748e999ad6ab16ddae4560465
+SHA1: e8624c34ee263c50a5a1313e2bf6a3c49cc9a6d9
+SHA256: 11613ad819537b4a539b777d6f1e9c6ceac0bbac00ea6c3e88a1ddc826c66600
+Section: utils
+Priority: optional
+Homepage: https://products.lemche.net/clauds-kde/
+Description: Switch the Claude desktop app between accounts (KDE Plasma)
+
+Package: clauds
+Version: 0.2.3
+Architecture: amd64
+Maintainer: https://github.com/LemcheNET/clauds-kde/issues
+Installed-Size: 12520
+Depends: qml6-module-qtquick-controls, qml6-module-qtquick-layouts, qml6-module-qtquick-templates, qml6-module-qtquick-window, libc6 (>= 2.38), libgcc-s1 (>= 3.0), libkf6colorscheme6 (>= 6.0.0), libkf6coreaddons6 (>= 6.0.0), libkf6notifications6 (>= 6.0.0), libkf6statusnotifieritem6 (>= 6.0.0), libqt6core6t64 (>= 6.10.2), libqt6gui6 (>= 6.1.2), libqt6network6 (>= 6.1.2), libqt6qml6 (>= 6.6.0), libqt6quick6 (>= 6.6.0), libqt6webenginecore6 (>= 6.6.0), libqt6webenginecore6-bin (>= 6.6.0), libqt6webenginewidgets6 (>= 6.6.0), libqt6widgets6 (>= 6.3.0), libstdc++6 (>= 13)
+Recommends: claude-desktop, qml6-module-org-kde-desktop
+Filename: pool/main/c/clauds/clauds_0.2.3_amd64.deb
+Size: 4991054
+MD5sum: 433e797625f4242396819a51458281ee
+SHA1: f7da152ede578cae9094bf76c95c5757dbdb903b
+SHA256: 30fe42730010264d618e7798a67166d4e4f4b146cc662ee44a0074e0bb83fe6a
+Section: utils
+Priority: optional
+Homepage: https://products.lemche.net/clauds-kde/
+Description: Switch the Claude desktop app between accounts (KDE Plasma)
+
+Package: git-ai
+Version: 1.1.0
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Installed-Size: 27
+Depends: git, bash, curl, jq, perl
+Suggests: ollama
+Filename: pool/main/g/git-ai/git-ai_1.1.0_all.deb
+Size: 11318
+MD5sum: 5b07fa524627bd8a210457e00f3fa34b
+SHA1: 0f41eca0e91ec5562e861776d7348538292279ba
+SHA256: bd221064b2ed93eafa999b753b6f7a8a92386061d65ae023793eac7a7ba2090d
+Section: vcs
+Priority: optional
+Homepage: https://github.com/LemcheNET/git-ai
+Description: LLM commit messages for git, local by default.
+ `git ai` drafts a commit message for the staged diff with an LLM and opens
+ it in  before committing. The default is a local Ollama model; other
+ providers (OpenAI-compatible servers, LM Studio, a local gateway, the
+ Anthropic API, the claude, codex and copilot CLIs) are opt-in, and nothing
+ is sent off the machine unless you allow it.
+
+Package: git-ai
+Version: 1.2.0
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Installed-Size: 32
+Depends: git, bash, curl, jq, perl
+Suggests: ollama
+Filename: pool/main/g/git-ai/git-ai_1.2.0_all.deb
+Size: 13452
+MD5sum: b6e4d203466eb8034bf398abc1771be1
+SHA1: 5af4d412f10d3576e25c81a75071bea827e15a8f
+SHA256: 53ecfb1732cc060e99e22640eb53419039a052d06c422cb0624fb8fb1d6340ea
+Section: vcs
+Priority: optional
+Homepage: https://github.com/LemcheNET/git-ai
+Description: LLM commit messages for git, local by default.
+ `git ai` drafts a commit message for the staged diff with an LLM and opens
+ it in  before committing. The default is a local Ollama model; other
+ providers (OpenAI-compatible servers, LM Studio, a local gateway, the
+ Anthropic API, the claude, codex and copilot CLIs) are opt-in, and nothing
+ is sent off the machine unless you allow it.
+
+Package: git-dco
+Version: 1.0.0
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Installed-Size: 28
+Depends: git, bash, coreutils, gh
+Filename: pool/main/g/git-dco/git-dco_1.0.0_all.deb
+Size: 11622
+MD5sum: bf29ccfefe01723cb52978f7d580640a
+SHA1: 7a80ce52191c277c01c8700a4a732cb475386ee8
+SHA256: 99bf6d1521356e63309b70ada61bed5ad912147c8a4c9652c94657ec25032737
+Section: vcs
+Priority: optional
+Homepage: https://github.com/LemcheNET/git-dco
+Description: Certify pull requests with your DCO sign-off (git dco).
+ `git dco` adds your Developer Certificate of Origin sign-off to the commits
+ of a pull request that lack one, after you have reviewed them, and re-signs
+ them with your key. It is for repositories where an agent or a bot opens the
+ pull requests and a human certifies them before they are merged. The
+ package also ships the `dco` GitHub workflow as an example.
+
+Package: git-dco
+Version: 1.1.0
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Installed-Size: 33
+Depends: git, bash, coreutils, gh
+Filename: pool/main/g/git-dco/git-dco_1.1.0_all.deb
+Size: 13410
+MD5sum: 6207c106fc8f5df14d6443d6430dcf0d
+SHA1: b06a121dbb699ce52dc638680c91cf51739c7144
+SHA256: 8e538da23bf52e728056cc3eb696ebd99d55bec9b2c6aea0a364a2a11375a3c7
+Section: vcs
+Priority: optional
+Homepage: https://github.com/LemcheNET/git-dco
+Description: Certify pull requests with your DCO sign-off (git dco).
+ `git dco` adds your Developer Certificate of Origin sign-off to the commits
+ of a pull request that lack one, after you have reviewed them, and re-signs
+ them with your key. It is for repositories where an agent or a bot opens the
+ pull requests and a human certifies them before they are merged. The
+ package also ships the `dco` GitHub workflow as an example.
+
+Package: lemchenet-archive-keyring
+Version: 1.2
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Filename: pool/main/l/lemchenet-archive-keyring/lemchenet-archive-keyring_1.2_all.deb
+Size: 1440
+MD5sum: dc834fc31179301aa56e06dea083bbbc
+SHA1: a2179448e8323e27a705295d2c8fe62a8f035d96
+SHA256: 7103f43e4039bf64ffb7b5b199f05e3afd9d54640f2f89f50327b9db367f21da
+Section: misc
+Priority: optional
+Homepage: https://products.lemche.net/
+Description: LemcheNET apt repository and its signing key
+ Adds the LemcheNET apt repository (https://products.lemche.net/apt) and the key
+ that signs it, so apt installs and updates the LemcheNET products: msol,
+ Clauds for KDE Plasma, Microphone Indicator, git-ai and git-dco.
+ .
+ Key fingerprint: 421F29A6EE6FEFAECF33830DAE4848F6C2CB503A
+
+Package: mic-indicator
+Version: 1.1.0
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Installed-Size: 50
+Depends: bash, pulseaudio-utils, libglib2.0-bin | systemd | qdbus-qt6
+Recommends: plasma-workspace (>= 4:6.0), plasma-pa
+Filename: pool/main/m/mic-indicator/mic-indicator_1.1.0_all.deb
+Size: 18614
+MD5sum: c4594e39391f06f918f124a4aa20325c
+SHA1: 8bfc7f2a8b9e5190848c35cbdf1e3582ad589382
+SHA256: a2a00d22c36b05b139b74ae5542c0ed4cfcdf5e3d4b33bffb311d494b8bd1869
+Section: kde
+Priority: optional
+Homepage: https://products.lemche.net/mic-indicator/
+Description: Microphone Indicator, a KDE Plasma 6 panel widget for the microphone.
+ It shows whether the microphone is muted, live, or captured by an
+ application, and which applications are capturing. A click toggles mute
+ through plasma-pa's own "Mute Microphone" action, so the click and the
+ hotkey always agree.
+
+Package: msol
+Version: 1.0.0
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Installed-Size: 115
+Depends: bash, python3 (>= 3.10), python3-pyqt6, libqt6svg6, curl, gpg, gpgv, dpkg, procps, qdbus-qt6
+Recommends: kwin-wayland | kwin-x11, libkf6service-bin, libkf6config-bin, desktop-file-utils
+Suggests: flatpak
+Filename: pool/main/m/msol/msol_1.0.0_all.deb
+Size: 41284
+MD5sum: a6f82e3bc7584b38da746a59b8cebf05
+SHA1: 106cc03c6e435b25da13971508853bfd861ac28b
+SHA256: 11db34cd3b162427ef66697ef24fe15accee0b9d9b7db71b4f09561820883441
+Section: web
+Priority: optional
+Homepage: https://lemchenet.github.io/msol/
+Description: Microsoft 365 web apps as separate windows on Linux, with one shared sign-in.
+ msol runs Word, Excel, Outlook, Teams and the other Microsoft web apps in
+ their own windows, each with its own taskbar entry and icon, sharing one
+ dedicated Microsoft Edge profile so you sign in once. Made for KDE Plasma.
+ Microsoft Edge itself is downloaded per user from Microsoft on first start.
+
+Package: msol
+Version: 1.1.0
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Installed-Size: 121
+Depends: bash, python3 (>= 3.10), python3-pyqt6, libqt6svg6, curl, gpg, gpgv, dpkg, procps, qdbus-qt6
+Recommends: kwin-wayland | kwin-x11, libkf6service-bin, libkf6config-bin, desktop-file-utils
+Suggests: flatpak
+Filename: pool/main/m/msol/msol_1.1.0_all.deb
+Size: 43180
+MD5sum: 932a08bf616b93cc0ecdfd6287de3601
+SHA1: a65b3b9d4a4429f70b72b0dc00befd42fd5903d2
+SHA256: 4d7c841108030048416688c4e4c70dc34be0c5757c6f0ad35dfe4b8531a7f451
+Section: web
+Priority: optional
+Homepage: https://products.lemche.net/msol/
+Description: Microsoft 365 web apps as separate windows on Linux, with one shared sign-in.
+ msol runs Word, Excel, Outlook, Teams and the other Microsoft web apps in
+ their own windows, each with its own taskbar entry and icon, sharing one
+ dedicated Microsoft Edge profile so you sign in once. Made for KDE Plasma.
+ Microsoft Edge itself is downloaded per user from Microsoft on first start.
+
+Package: msol
+Version: 1.2.0
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Installed-Size: 123
+Depends: bash, python3 (>= 3.10), python3-pyqt6, libqt6svg6, curl, gpg, gpgv, dpkg, procps, qdbus-qt6
+Recommends: kwin-wayland | kwin-x11, libkf6service-bin, libkf6config-bin, desktop-file-utils
+Suggests: flatpak
+Filename: pool/main/m/msol/msol_1.2.0_all.deb
+Size: 44362
+MD5sum: 45bbac2b7e2ac6f95a2e774a6d36b218
+SHA1: 9c0d7dcff89e9e17e8542e1f593fd29582691007
+SHA256: 9220fbe9cc11ef0e4883e790b816b6c72bc5bb98af59795e7d3adb34909c1faa
+Section: web
+Priority: optional
+Homepage: https://products.lemche.net/msol/
+Description: Microsoft 365 web apps as separate windows on Linux, with one shared sign-in.
+ msol runs Word, Excel, Outlook, Teams and the other Microsoft web apps in
+ their own windows, each with its own taskbar entry and icon, sharing one
+ dedicated Microsoft Edge profile so you sign in once. Made for KDE Plasma.
+ Microsoft Edge itself is downloaded per user from Microsoft on first start.
+
+Package: msol
+Version: 1.3.0
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Installed-Size: 131
+Depends: bash, python3 (>= 3.10), python3-pyqt6, libqt6svg6, curl, gpg, gpgv, dpkg, procps, qdbus-qt6
+Recommends: kwin-wayland | kwin-x11, libkf6service-bin, libkf6config-bin, desktop-file-utils
+Suggests: flatpak
+Filename: pool/main/m/msol/msol_1.3.0_all.deb
+Size: 47476
+MD5sum: 0aae470d36d74b60b414a2f98fc9b9b7
+SHA1: 0ce1b3b90480664ac7d3c421880c8cd3bd5ebf71
+SHA256: 93cb5228fef2bd8225ec6594403dc592aa907ddb5780ef0cce155e4b3cc04fc7
+Section: web
+Priority: optional
+Homepage: https://products.lemche.net/msol/
+Description: Microsoft 365 web apps as separate windows on Linux, with one shared sign-in.
+ msol runs Word, Excel, Outlook, Teams and the other Microsoft web apps in
+ their own windows, each with its own taskbar entry and icon, sharing one
+ dedicated Microsoft Edge profile so you sign in once. Made for KDE Plasma.
+ Microsoft Edge itself is downloaded per user from Microsoft on first start.
+
+Package: msol
+Version: 1.3.1
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Installed-Size: 131
+Depends: bash, python3 (>= 3.10), python3-pyqt6, libqt6svg6, curl, gpg, gpgv, dpkg, procps, qdbus-qt6
+Recommends: kwin-wayland | kwin-x11, libkf6service-bin, libkf6config-bin, desktop-file-utils
+Suggests: flatpak
+Filename: pool/main/m/msol/msol_1.3.1_all.deb
+Size: 47688
+MD5sum: ccd25be4c2588daf6c793fbaf8b3c8ee
+SHA1: 4100c1c04545944bed68c264d0870ad6c9153048
+SHA256: 43366745f40f080aa590bcb42965dfa6f0a3dbdcff87e1294cfc303460a61c4b
+Section: web
+Priority: optional
+Homepage: https://products.lemche.net/msol/
+Description: Microsoft 365 web apps as separate windows on Linux, with one shared sign-in.
+ msol runs Word, Excel, Outlook, Teams and the other Microsoft web apps in
+ their own windows, each with its own taskbar entry and icon, sharing one
+ dedicated Microsoft Edge profile so you sign in once. Made for KDE Plasma.
+ Microsoft Edge itself is downloaded per user from Microsoft on first start.
+
+Package: msol
+Version: 1.4.0
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Installed-Size: 144
+Depends: bash, python3 (>= 3.10), python3-pyqt6, libqt6svg6, curl, gpg, gpgv, dpkg, procps, qdbus-qt6
+Recommends: kwin-wayland | kwin-x11, libkf6service-bin, libkf6config-bin, desktop-file-utils, bash-completion
+Suggests: flatpak
+Filename: pool/main/m/msol/msol_1.4.0_all.deb
+Size: 52544
+MD5sum: d93764e5d96b17a685815dfcb60e246e
+SHA1: d56d917ad31a18d0518c521964dd6e9f416a9cbd
+SHA256: 827e402be122c8531125cce493c22140db1cd84f902b7502751fbaf9c729c8d7
+Section: web
+Priority: optional
+Homepage: https://products.lemche.net/msol/
+Description: Microsoft 365 web apps as separate windows on Linux, with one shared sign-in.
+ msol runs Word, Excel, Outlook, Teams and the other Microsoft web apps in
+ their own windows, each with its own taskbar entry and icon, sharing one
+ dedicated Microsoft Edge profile so you sign in once. Made for KDE Plasma.
+ Microsoft Edge itself is downloaded per user from Microsoft on first start.
+
+Package: msol
+Version: 1.5.0
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Installed-Size: 175
+Depends: bash, python3 (>= 3.10), python3-pyqt6, libqt6svg6, curl, gpg, gpgv, dpkg, procps, qdbus-qt6
+Recommends: kwin-wayland | kwin-x11, libkf6service-bin, libkf6config-bin, desktop-file-utils, bash-completion
+Suggests: flatpak
+Filename: pool/main/m/msol/msol_1.5.0_all.deb
+Size: 62036
+MD5sum: f48749fe8980367172330d44e22af573
+SHA1: cd2007af05a6c90d5ae08be59ee84a58cce2ddca
+SHA256: 7846b8f10c422619556056ffdd211186be7e6df2900d262e3d23f8f7ba42ceba
+Section: web
+Priority: optional
+Homepage: https://products.lemche.net/msol/
+Description: Microsoft 365 web apps as separate windows on Linux, with one shared sign-in.
+ msol runs Word, Excel, Outlook, Teams and the other Microsoft web apps in
+ their own windows, each with its own taskbar entry and icon, sharing one
+ dedicated Microsoft Edge profile so you sign in once. Made for KDE Plasma.
+ Microsoft Edge itself is downloaded per user from Microsoft on first start.
+
+Package: msol
+Version: 1.6.0
+Architecture: all
+Maintainer: LemcheNET <https://github.com/LemcheNET>
+Installed-Size: 227
+Depends: bash, python3 (>= 3.10), python3-pyqt6, libqt6svg6, curl, gpg, gpgv, dpkg, procps, qdbus-qt6
+Recommends: kwin-wayland | kwin-x11, libkf6service-bin, libkf6config-bin, desktop-file-utils, bash-completion
+Suggests: flatpak
+Filename: pool/main/m/msol/msol_1.6.0_all.deb
+Size: 76766
+MD5sum: b9f71f1445ff43ee870b7be1e6c2ac3a
+SHA1: 80602bbb1597c3a1e64d43032e5e609797db9f1c
+SHA256: d0aa382e56e3bb444ff57804a974a6833280f13f09a993caee7e632524ac15fb
+Section: web
+Priority: optional
+Homepage: https://products.lemche.net/msol/
+Description: Microsoft 365 web apps as separate windows on Linux, with one shared sign-in.
+ msol runs Word, Excel, Outlook, Teams and the other Microsoft web apps in
+ their own windows, each with its own taskbar entry and icon, sharing one
+ dedicated Microsoft Edge profile so you sign in once. Made for KDE Plasma.
+ Microsoft Edge itself is downloaded per user from Microsoft on first start.
+

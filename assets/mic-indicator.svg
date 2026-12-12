@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Microphone Indicator</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d5bd9"/>
+      <stop offset="1" stop-color="#2a2f8f"/>
+    </linearGradient>
+    <linearGradient id="capsule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#dfe4f5"/>
+    </linearGradient>
+    <linearGradient id="live" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ff6b6b"/>
+      <stop offset="1" stop-color="#e03131"/>
+    </linearGradient>
+  </defs>
+
+  <!-- tile background -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+
+  <!-- microphone -->
+  <rect x="96" y="44" width="64" height="112" rx="32" fill="url(#capsule)"/>
+  <g fill="#2a2f8f" opacity="0.18">
+    <rect x="110" y="70" width="36" height="6" rx="3"/>
+    <rect x="110" y="86" width="36" height="6" rx="3"/>
+    <rect x="110" y="102" width="36" height="6" rx="3"/>
+  </g>
+  <path d="M76 120 C76 154 100 178 128 178 C156 178 180 154 180 120"
+        fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round"/>
+  <rect x="122" y="178" width="12" height="28" fill="#ffffff"/>
+  <rect x="94" y="200" width="68" height="12" rx="6" fill="#ffffff"/>
+
+  <!-- in-use marker -->
+  <circle cx="190" cy="66" r="26" fill="url(#live)" stroke="#2f3ab0" stroke-width="7"/>
+</svg>

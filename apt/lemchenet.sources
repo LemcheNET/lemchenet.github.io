@@ -1,0 +1,7 @@
+# LemcheNET apt repository: https://products.lemche.net/
+Types: deb
+URIs: https://products.lemche.net/apt
+Suites: stable
+Components: main
+Architectures: amd64
+Signed-By: /usr/share/keyrings/lemchenet-archive-keyring.gpg

@@ -1,0 +1,30 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sat, 12 Dec 2026 18:26:03 +0000
+Description: LemcheNET products
+Label: LemcheNET
+Origin: LemcheNET
+Suite: stable
+MD5Sum:
+ 470a26c7ee5a0176dc64636c964de324            18029 main/binary-amd64/Packages
+ 8deef263faa0fd263f6f9c0ff28800c1             3860 main/binary-amd64/Packages.gz
+SHA1:
+ 54175c426ec24287ab6cee5610f524bc94d193df            18029 main/binary-amd64/Packages
+ 7f742caa53d20436fa37d4be14e8fa274589714c             3860 main/binary-amd64/Packages.gz
+SHA256:
+ ac7a7e81becd522f122b28cee6648f76927e912254d944ffe0d3b1dfe3bda963            18029 main/binary-amd64/Packages
+ 4756f8273762ffcf8c697fed1f5b2474db2f9c6ab0f475db227158f30385dc2d             3860 main/binary-amd64/Packages.gz
+SHA512:
+ 7758b7c07d08e015e631b208a8dd96b2d8ef2c46aa9055d8ea56c242ebed7e9a72afbbe7b9f072876915c4dfd77e17a88bfad8b2264e00c92fb56b349af6b439            18029 main/binary-amd64/Packages
+ 97a0ee6ae237c63d259623aaf8afce7c370c3bddba5a361e60e2ddad6431a3b63c1f50dc07b0883dbf0b99189b08ed0a9110fa9cfd38aec2f91a6ab42ac6784d             3860 main/binary-amd64/Packages.gz
+-----BEGIN PGP SIGNATURE-----
+
+iHUEARYKAB0WIQRCHymm7m/vrs8zgw2uSEj2wstQOgUCax2RuwAKCRCuSEj2wstQ
+OhPOAP0YdUq6mHG/pcfACxMrDw9Sov5om9/fdOP2lGKjtaZu6AD+NKdVra7mQ+uM
+wejOOUSjpQzRfb1fws/UXx0J72n4CwM=
+=Nbcp
+-----END PGP SIGNATURE-----
