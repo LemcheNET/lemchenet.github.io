@@ -1,0 +1,20 @@
+Architectures: amd64
+Codename: stable
+Components: main
+Date: Sat, 19 Dec 2026 09:21:13 +0000
+Description: LemcheNET products
+Label: LemcheNET
+Origin: LemcheNET
+Suite: stable
+MD5Sum:
+ 262296e1f51d12c656ca45d7a4bf8d8e            18029 main/binary-amd64/Packages
+ 0e458a903058fbc36c341d9a3e051b44             3862 main/binary-amd64/Packages.gz
+SHA1:
+ 680417cb6d5224112aa93f540953f9806cb11255            18029 main/binary-amd64/Packages
+ 7c07df5277f3aba1cdeb87f66175baa820d9122e             3862 main/binary-amd64/Packages.gz
+SHA256:
+ e0aee16df895411ac8ab3650f0d652da93fadea9cbb32f3e123e072af8c43116            18029 main/binary-amd64/Packages
+ b4e29b05c7d93fea8512bf018d91a6df1505db0bbf592a8cbb0525cf2cd77e79             3862 main/binary-amd64/Packages.gz
+SHA512:
+ 9dca43aaaf239f42bc0ca7a2495a83e37498fbfadcd0fc65c2928401777024cfff672bcedbb73fa7f30c8b895a781285dbdef01c48a6dd4b0e1c239310db1ba9            18029 main/binary-amd64/Packages
+ 3f2cc69912a5ae86ab854b23be869f5e8058af866d5e2a75e7a5513b12783fabbaf0b444494ff11d6c96356f885d7fec496390d2ddc202a61e7f5e8006b86f6a             3862 main/binary-amd64/Packages.gz

@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lemche.NET products</title>
+<meta name="description" content="Open-source tools from Lemche.NET.">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<style>
+  :root {
+    --bg: #f7f7f5; --fg: #1c1d1f; --muted: #5d6066; --card: #ffffff; --line: #e3e3df;
+    --accent: #3b6fd8; --accent-fg: #ffffff; --radius: 16px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #16171a; --fg: #ececec; --muted: #a2a5ab; --card: #1f2024; --line: #2d2f34;
+            --accent: #7aa2f7; --accent-fg: #0d1117; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--bg); color: var(--fg);
+         font: 17px/1.6 system-ui, -apple-system, "Segoe UI", "Noto Sans", Ubuntu, sans-serif; }
+  a { color: var(--accent); }
+  .wrap { max-width: 960px; margin: 0 auto; padding: 0 24px; }
+  header { padding: 64px 0 40px; }
+  .eyebrow { color: var(--muted); font-weight: 600; letter-spacing: .08em; text-transform: uppercase; font-size: 13px; margin: 0 0 10px; }
+  h1 { font-size: clamp(34px, 5vw, 48px); line-height: 1.1; letter-spacing: -0.02em; margin: 0 0 14px; }
+  header p { color: var(--muted); font-size: 19px; margin: 0; max-width: 36em; }
+
+  .products { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 20px; padding-bottom: 64px; }
+  .product { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px;
+             display: flex; flex-direction: column; gap: 14px; }
+  .product .head { display: flex; align-items: center; gap: 16px; }
+  .product img { width: 64px; height: 64px; flex: none; }
+  .product h2 { margin: 0; font-size: 22px; }
+  .product .tag { color: var(--muted); font-size: 14px; margin: 2px 0 0; }
+  .product p { margin: 0; color: var(--muted); font-size: 15.5px; }
+  .links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: auto; padding-top: 6px; }
+  .btn { display: inline-block; padding: 9px 16px; border-radius: 10px; font-weight: 600; text-decoration: none; font-size: 15px; }
+  .btn.primary { background: var(--accent); color: var(--accent-fg); }
+  .btn.secondary { border: 1px solid var(--line); color: var(--fg); }
+
+  .apt { background: var(--card); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; margin-bottom: 64px; }
+  .apt h2 { margin: 0 0 8px; font-size: 22px; }
+  .apt p { margin: 0 0 12px; color: var(--muted); font-size: 15.5px; }
+  .apt pre { margin: 0 0 12px; padding: 14px 16px; border-radius: 10px; background: var(--bg); border: 1px solid var(--line);
+             overflow-x: auto; font-size: 14px; line-height: 1.5; }
+  .apt code { font-family: ui-monospace, "Cascadia Code", "DejaVu Sans Mono", monospace; }
+
+  footer { border-top: 1px solid var(--line); padding: 26px 0 44px; color: var(--muted); font-size: 14px; }
+  footer p { margin: 6px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">Lemche.NET</p>
+    <h1>Products</h1>
+    <p>Open-source tools from Lemche.NET, free to use under their open-source licences.</p>
+  </header>
+
+  <main class="products">
+    <article class="product">
+      <div class="head">
+        <img src="assets/msol.svg" alt="" width="64" height="64">
+        <div>
+          <h2>msol</h2>
+          <p class="tag">Linux · KDE Plasma</p>
+        </div>
+      </div>
+      <p>Microsoft 365 web apps as real windows on Linux. Word, Excel, Outlook, Teams and the others each get
+        their own window, taskbar entry and icon, and one sign-in covers them all.</p>
+      <div class="links">
+        <a class="btn primary" href="msol/">Learn more</a>
+        <a class="btn secondary" href="https://github.com/LemcheNET/msol/releases/latest">Download</a>
+        <a class="btn secondary" href="https://github.com/LemcheNET/msol">GitHub</a>
+      </div>
+    </article>
+    <article class="product">
+      <div class="head">
+        <img src="assets/mic-indicator.svg" alt="" width="64" height="64">
+        <div>
+          <h2>Microphone Indicator</h2>
+          <p class="tag">Linux · KDE Plasma</p>
+        </div>
+      </div>
+      <p>A panel widget that always shows whether your microphone is muted, live or in use by an app, and
+        mutes it with one click or the hotkey you already have.</p>
+      <div class="links">
+        <a class="btn primary" href="mic-indicator/">Learn more</a>
+        <a class="btn secondary" href="https://github.com/LemcheNET/mic-indicator/releases/latest">Download</a>
+        <a class="btn secondary" href="https://github.com/LemcheNET/mic-indicator">GitHub</a>
+      </div>
+    </article>
+    <article class="product">
+      <div class="head">
+        <img src="assets/hamsterprojekt.svg" alt="" width="64" height="64">
+        <div>
+          <h2>HamsterProjekt</h2>
+          <p class="tag">Linux · KDE Plasma</p>
+        </div>
+      </div>
+      <p>The Hamster time tracker, revived: a KDE Plasma 6 panel widget and windows, and a backend that keeps
+        your time in plain Markdown files.</p>
+      <div class="links">
+        <a class="btn primary" href="https://hamsterprojekt.github.io/">Learn more</a>
+        <a class="btn secondary" href="https://github.com/HamsterProjekt/hamster-kde/releases/latest">Download</a>
+        <a class="btn secondary" href="https://github.com/HamsterProjekt">GitHub</a>
+      </div>
+    </article>
+    <article class="product">
+      <div class="head">
+        <img src="assets/linuxhello.svg" alt="" width="64" height="64">
+        <div>
+          <h2>Linux Hello</h2>
+          <p class="tag">Linux desktop · Pre-alpha</p>
+        </div>
+      </div>
+      <p>Passkeys and secrets for the Linux desktop. Unlock once with face, fingerprint or PIN, and passkeys
+        work in browsers and apps. No releases yet.</p>
+      <div class="links">
+        <a class="btn primary" href="https://linuxhello.github.io/">Learn more</a>
+        <a class="btn secondary" href="https://github.com/LinuxHello/linux-hello">GitHub</a>
+      </div>
+    </article>
+    <article class="product">
+      <div class="head">
+        <img src="assets/clauds.svg" alt="" width="64" height="64">
+        <div>
+          <h2>Clauds for KDE Plasma</h2>
+          <p class="tag">Linux · KDE Plasma</p>
+        </div>
+      </div>
+      <p>Switch the Claude desktop app between accounts from the system tray. One click per switch, every account
+        stays signed in, and you can run accounts side by side with live usage limits for each.</p>
+      <div class="links">
+        <a class="btn primary" href="clauds-kde/">Learn more</a>
+        <a class="btn secondary" href="https://github.com/LemcheNET/clauds-kde/releases/latest">Download</a>
+        <a class="btn secondary" href="https://github.com/LemcheNET/clauds-kde">GitHub</a>
+      </div>
+    </article>
+    <article class="product">
+      <div class="head">
+        <img src="assets/git-ai.svg" alt="" width="64" height="64">
+        <div>
+          <h2>git-ai</h2>
+          <p class="tag">Git extension · Linux, macOS</p>
+        </div>
+      </div>
+      <p><code>git ai</code> drafts a commit message for your staged changes with a local model and opens it in
+        your editor before committing. Cloud models are opt-in, and nothing leaves your machine unless you allow it.</p>
+      <div class="links">
+        <a class="btn primary" href="https://github.com/LemcheNET/git-ai#readme">Learn more</a>
+        <a class="btn secondary" href="https://github.com/LemcheNET/git-ai/releases/latest">Download</a>
+        <a class="btn secondary" href="https://github.com/LemcheNET/git-ai">GitHub</a>
+      </div>
+    </article>
+    <article class="product">
+      <div class="head">
+        <img src="assets/git-dco.svg" alt="" width="64" height="64">
+        <div>
+          <h2>git-dco</h2>
+          <p class="tag">Git extension · GitHub</p>
+        </div>
+      </div>
+      <p>Certify pull requests that an agent or a bot opened. <code>git dco</code> lists the commits without a
+        DCO sign-off, and once you have reviewed them, adds yours and signs them with your key.</p>
+      <div class="links">
+        <a class="btn primary" href="https://github.com/LemcheNET/git-dco#readme">Learn more</a>
+        <a class="btn secondary" href="https://github.com/LemcheNET/git-dco/releases/latest">Download</a>
+        <a class="btn secondary" href="https://github.com/LemcheNET/git-dco">GitHub</a>
+      </div>
+    </article>
+  </main>
+
+  <section class="apt" id="apt">
+    <h2>Install with apt</h2>
+    <p>The packaged products come from one signed apt repository. Add it once, and apt installs them and updates them
+      with the rest of your system (Debian, Ubuntu, Kubuntu, KDE neon).</p>
+<pre><code>curl -fsSLo /tmp/lemchenet-archive-keyring.deb https://products.lemche.net/apt/lemchenet-archive-keyring.deb
+sudo apt install /tmp/lemchenet-archive-keyring.deb
+sudo apt update
+sudo apt install msol clauds mic-indicator git-ai git-dco</code></pre>
+    <p>The <code>lemchenet-archive-keyring</code> package adds the repository and the key that signs it, and keeps both
+      up to date. To add them by hand instead, put
+      <a href="apt/lemchenet-archive-keyring.gpg">lemchenet-archive-keyring.gpg</a> in <code>/usr/share/keyrings/</code>
+      and <a href="apt/lemchenet.sources">lemchenet.sources</a> in <code>/etc/apt/sources.list.d/</code>.</p>
+  </section>
+</div>
+
+<footer>
+  <div class="wrap">
+    <p>Built by <a href="https://lemche.net">Valdemar Lemche</a> · <a href="https://github.com/LemcheNET">Lemche.NET on GitHub</a></p>
+    <p>Product names of third parties mentioned on these pages are trademarks of their owners; Lemche.NET products
+      are independent projects and not endorsed by them.</p>
+  </div>
+</footer>
+</body>
+</html>
