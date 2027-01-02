@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Lemche.NET Ansible Terminal Chevron Icon">
+  <title>Lemche.NET Ansible Icon</title>
+    <rect x="0" y="0" width="512" height="512" rx="77" fill="#2546C7"/>
+    <rect x="52" y="52" width="408" height="408" rx="25" fill="#343131"/>
+    <circle cx="111" cy="111" r="25" fill="#FCFCFC"/>
+    <polygon points="183.5,155 285.5,257.5 183.5,360 154,330.5 226.5,257.5 154,184.5" fill="#5BBDBF"/>
+    <rect x="299" y="301" width="59" height="59" fill="#FFC13B"/>
+</svg>

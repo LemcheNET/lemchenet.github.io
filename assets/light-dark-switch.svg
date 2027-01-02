@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <title>Light/Dark Switch</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3d5bd9"/>
+      <stop offset="1" stop-color="#2a2f8f"/>
+    </linearGradient>
+  </defs>
+
+  <!-- tile background -->
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#bg)"/>
+
+  <!-- left: half a sun with its rays -->
+  <path d="M120 78 A50 50 0 0 0 120 178 Z" fill="#ffffff"/>
+  <g stroke="#ffffff" stroke-width="12" stroke-linecap="round">
+    <path d="M52 128 H34"/>
+    <path d="M73 73 L60 60"/>
+    <path d="M73 183 L60 196"/>
+    <path d="M114 52 V34"/>
+    <path d="M114 204 V222"/>
+  </g>
+
+  <!-- right: a crescent moon -->
+  <path d="M140 60 A68 68 0 0 1 140 196 A84 84 0 0 0 140 60 Z" fill="#ffffff"/>
+</svg>
